@@ -11,7 +11,7 @@ Demo Video URL: https://www.youtube.com/watch?v=l5Pdmqc2t2g
 **Support Staff** can view all tickets (filter by status), update any ticket, change status, comment and **close** tickets (resolution required).
 **Administrator** can create user accounts of any role, list users, **deactivate** users and **reactivate** users.
 
-There is a default administrator account set up: username `admin`, password `ChangeMe123`. Users are advised to log in, create your own admin and support accounts, then deactivate the default one.
+There is a default administrator account set up: username `admin`, password `ChangeMe123`. Users are advised to log in, create their own admin and support accounts, then deactivate the default one.
 
 ## User-facing features
 1. Account registration and login (passwords hashed with salted PBKDF2)
