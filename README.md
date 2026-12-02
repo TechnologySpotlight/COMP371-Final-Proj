@@ -1,6 +1,6 @@
-# University IT Ticketing System
+# UFV IT Ticketing System
 
-A command-line IT help-desk application for a university, written in **Java 21**, built with **Maven**, and persisted in **MongoDB**.
+A command-line IT help-desk application for UFV, written in **Java 21**, built with **Maven**, using **MongoDB** as a database.
 
 Git Repository URL: https://github.com/TechnologySpotlight/COMP371-Final-Proj
 
